@@ -1,0 +1,872 @@
+[
+  {
+    "id": 1,
+    "name": "Aarav Mehta",
+    "transactions": [
+      {
+        "scheme": "HDFC Capital Builder Fund",
+        "type": "buy",
+        "amount": 47214
+      },
+      {
+        "scheme": "HDFC Balanced Fund",
+        "type": "buy",
+        "amount": 13038
+      },
+      {
+        "scheme": "HDFC Arbitrage Fund",
+        "type": "buy",
+        "amount": 36109
+      },
+      {
+        "scheme": "HDFC Balanced Fund",
+        "type": "sell",
+        "amount": 7258
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Priya Sharma",
+    "transactions": [
+      {
+        "scheme": "HDFC Balanced Fund",
+        "type": "buy",
+        "amount": 10817
+      },
+      {
+        "scheme": "HDFC Equity Fund",
+        "type": "buy",
+        "amount": 6112
+      },
+      {
+        "scheme": "HDFC Core By Satellite Fund",
+        "type": "buy",
+        "amount": 15299
+      },
+      {
+        "scheme": "HDFC Arbitrage Fund",
+        "type": "buy",
+        "amount": 12969
+      },
+      {
+        "scheme": "HDFC Balanced Fund",
+        "type": "sell",
+        "amount": 10564
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Rahul Verma",
+    "transactions": [
+      {
+        "scheme": "HDFC Equity Fund",
+        "type": "buy",
+        "amount": 5341
+      },
+      {
+        "scheme": "HDFC Equity Fund",
+        "type": "buy",
+        "amount": 15466
+      },
+      {
+        "scheme": "HDFC Core By Satellite Fund",
+        "type": "buy",
+        "amount": 30618
+      },
+      {
+        "scheme": "HDFC Equity Fund",
+        "type": "buy",
+        "amount": 42622
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Neha Joshi",
+    "transactions": [
+      {
+        "scheme": "HDFC Balanced Fund",
+        "type": "buy",
+        "amount": 10108
+      },
+      {
+        "scheme": "HDFC Arbitrage Fund",
+        "type": "buy",
+        "amount": 42043
+      },
+      {
+        "scheme": "HDFC Core By Satellite Fund",
+        "type": "buy",
+        "amount": 34117
+      },
+      {
+        "scheme": "HDFC Equity Fund",
+        "type": "buy",
+        "amount": 41911
+      },
+      {
+        "scheme": "HDFC Equity Fund",
+        "type": "buy",
+        "amount": 7721
+      },
+      {
+        "scheme": "HDFC Core By Satellite Fund",
+        "type": "sell",
+        "amount": 23939
+      },
+      {
+        "scheme": "HDFC Core By Satellite Fund",
+        "type": "sell",
+        "amount": 6492
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Kunal Desai",
+    "transactions": [
+      {
+        "scheme": "HDFC Equity Fund",
+        "type": "buy",
+        "amount": 47969
+      },
+      {
+        "scheme": "HDFC Equity Fund",
+        "type": "buy",
+        "amount": 32385
+      },
+      {
+        "scheme": "HDFC Balanced Fund",
+        "type": "buy",
+        "amount": 12859
+      },
+      {
+        "scheme": "HDFC Arbitrage Fund",
+        "type": "buy",
+        "amount": 18712
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Sanya Kapoor",
+    "transactions": [
+      {
+        "scheme": "HDFC Equity Fund",
+        "type": "buy",
+        "amount": 15932
+      },
+      {
+        "scheme": "HDFC Balanced Fund",
+        "type": "buy",
+        "amount": 37851
+      },
+      {
+        "scheme": "HDFC Balanced Fund",
+        "type": "buy",
+        "amount": 26529
+      },
+      {
+        "scheme": "HDFC Capital Builder Fund",
+        "type": "buy",
+        "amount": 12223
+      },
+      {
+        "scheme": "HDFC Equity Fund",
+        "type": "buy",
+        "amount": 14183
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Rohit Malhotra",
+    "transactions": [
+      {
+        "scheme": "HDFC Balanced Fund",
+        "type": "buy",
+        "amount": 19022
+      },
+      {
+        "scheme": "HDFC Arbitrage Fund",
+        "type": "buy",
+        "amount": 32660
+      },
+      {
+        "scheme": "HDFC Arbitrage Fund",
+        "type": "buy",
+        "amount": 9343
+      },
+      {
+        "scheme": "HDFC Capital Builder Fund",
+        "type": "buy",
+        "amount": 33504
+      },
+      {
+        "scheme": "HDFC Balanced Fund",
+        "type": "sell",
+        "amount": 2509
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Meera Iyer",
+    "transactions": [
+      {
+        "scheme": "HDFC Capital Builder Fund",
+        "type": "buy",
+        "amount": 35654
+      },
+      {
+        "scheme": "HDFC Core By Satellite Fund",
+        "type": "buy",
+        "amount": 39012
+      },
+      {
+        "scheme": "HDFC Balanced Fund",
+        "type": "buy",
+        "amount": 25580
+      },
+      {
+        "scheme": "HDFC Arbitrage Fund",
+        "type": "buy",
+        "amount": 13048
+      },
+      {
+        "scheme": "HDFC Core By Satellite Fund",
+        "type": "buy",
+        "amount": 20475
+      },
+      {
+        "scheme": "HDFC Capital Builder Fund",
+        "type": "sell",
+        "amount": 35465
+      },
+      {
+        "scheme": "HDFC Balanced Fund",
+        "type": "sell",
+        "amount": 21916
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Vikram Singh",
+    "transactions": [
+      {
+        "scheme": "HDFC Core By Satellite Fund",
+        "type": "buy",
+        "amount": 6492
+      },
+      {
+        "scheme": "HDFC Core By Satellite Fund",
+        "type": "buy",
+        "amount": 32874
+      },
+      {
+        "scheme": "HDFC Equity Fund",
+        "type": "buy",
+        "amount": 30847
+      },
+      {
+        "scheme": "HDFC Balanced Fund",
+        "type": "buy",
+        "amount": 26581
+      },
+      {
+        "scheme": "HDFC Capital Builder Fund",
+        "type": "buy",
+        "amount": 11314
+      },
+      {
+        "scheme": "HDFC Equity Fund",
+        "type": "sell",
+        "amount": 1958
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Ananya Nair",
+    "transactions": [
+      {
+        "scheme": "HDFC Core By Satellite Fund",
+        "type": "buy",
+        "amount": 38974
+      },
+      {
+        "scheme": "HDFC Balanced Fund",
+        "type": "buy",
+        "amount": 14168
+      },
+      {
+        "scheme": "HDFC Capital Builder Fund",
+        "type": "buy",
+        "amount": 28872
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Ishaan Chatterjee",
+    "transactions": [
+      {
+        "scheme": "HDFC Balanced Fund",
+        "type": "buy",
+        "amount": 43720
+      },
+      {
+        "scheme": "HDFC Capital Builder Fund",
+        "type": "buy",
+        "amount": 20837
+      },
+      {
+        "scheme": "HDFC Balanced Fund",
+        "type": "buy",
+        "amount": 18748
+      },
+      {
+        "scheme": "HDFC Capital Builder Fund",
+        "type": "sell",
+        "amount": 4839
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Ritika Agarwal",
+    "transactions": [
+      {
+        "scheme": "HDFC Equity Fund",
+        "type": "buy",
+        "amount": 35782
+      },
+      {
+        "scheme": "HDFC Arbitrage Fund",
+        "type": "buy",
+        "amount": 24718
+      },
+      {
+        "scheme": "HDFC Core By Satellite Fund",
+        "type": "buy",
+        "amount": 34461
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Aditya Khanna",
+    "transactions": [
+      {
+        "scheme": "HDFC Core By Satellite Fund",
+        "type": "buy",
+        "amount": 33414
+      },
+      {
+        "scheme": "HDFC Equity Fund",
+        "type": "buy",
+        "amount": 7547
+      },
+      {
+        "scheme": "HDFC Capital Builder Fund",
+        "type": "buy",
+        "amount": 11365
+      },
+      {
+        "scheme": "HDFC Equity Fund",
+        "type": "buy",
+        "amount": 16512
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Shruti Patel",
+    "transactions": [
+      {
+        "scheme": "HDFC Balanced Fund",
+        "type": "buy",
+        "amount": 44648
+      },
+      {
+        "scheme": "HDFC Capital Builder Fund",
+        "type": "buy",
+        "amount": 6764
+      },
+      {
+        "scheme": "HDFC Core By Satellite Fund",
+        "type": "buy",
+        "amount": 40531
+      },
+      {
+        "scheme": "HDFC Capital Builder Fund",
+        "type": "buy",
+        "amount": 13011
+      },
+      {
+        "scheme": "HDFC Balanced Fund",
+        "type": "buy",
+        "amount": 13353
+      },
+      {
+        "scheme": "HDFC Core By Satellite Fund",
+        "type": "sell",
+        "amount": 37818
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Arjun Saxena",
+    "transactions": [
+      {
+        "scheme": "HDFC Balanced Fund",
+        "type": "buy",
+        "amount": 33891
+      },
+      {
+        "scheme": "HDFC Equity Fund",
+        "type": "buy",
+        "amount": 48811
+      },
+      {
+        "scheme": "HDFC Arbitrage Fund",
+        "type": "buy",
+        "amount": 11421
+      },
+      {
+        "scheme": "HDFC Arbitrage Fund",
+        "type": "buy",
+        "amount": 40906
+      },
+      {
+        "scheme": "HDFC Equity Fund",
+        "type": "buy",
+        "amount": 18331
+      },
+      {
+        "scheme": "HDFC Balanced Fund",
+        "type": "sell",
+        "amount": 18101
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Simran Kaur",
+    "transactions": [
+      {
+        "scheme": "HDFC Arbitrage Fund",
+        "type": "buy",
+        "amount": 33063
+      },
+      {
+        "scheme": "HDFC Core By Satellite Fund",
+        "type": "buy",
+        "amount": 18486
+      },
+      {
+        "scheme": "HDFC Arbitrage Fund",
+        "type": "buy",
+        "amount": 41043
+      },
+      {
+        "scheme": "HDFC Capital Builder Fund",
+        "type": "buy",
+        "amount": 28970
+      },
+      {
+        "scheme": "HDFC Capital Builder Fund",
+        "type": "buy",
+        "amount": 47116
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Nikhil Reddy",
+    "transactions": [
+      {
+        "scheme": "HDFC Capital Builder Fund",
+        "type": "buy",
+        "amount": 28768
+      },
+      {
+        "scheme": "HDFC Capital Builder Fund",
+        "type": "buy",
+        "amount": 28414
+      },
+      {
+        "scheme": "HDFC Equity Fund",
+        "type": "buy",
+        "amount": 25707
+      },
+      {
+        "scheme": "HDFC Core By Satellite Fund",
+        "type": "buy",
+        "amount": 17803
+      },
+      {
+        "scheme": "HDFC Balanced Fund",
+        "type": "buy",
+        "amount": 19931
+      },
+      {
+        "scheme": "HDFC Balanced Fund",
+        "type": "sell",
+        "amount": 15574
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Tanvi Deshmukh",
+    "transactions": [
+      {
+        "scheme": "HDFC Equity Fund",
+        "type": "buy",
+        "amount": 35849
+      },
+      {
+        "scheme": "HDFC Balanced Fund",
+        "type": "buy",
+        "amount": 30432
+      },
+      {
+        "scheme": "HDFC Equity Fund",
+        "type": "buy",
+        "amount": 7586
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Kartik Bansal",
+    "transactions": [
+      {
+        "scheme": "HDFC Core By Satellite Fund",
+        "type": "buy",
+        "amount": 10514
+      },
+      {
+        "scheme": "HDFC Core By Satellite Fund",
+        "type": "buy",
+        "amount": 35869
+      },
+      {
+        "scheme": "HDFC Arbitrage Fund",
+        "type": "buy",
+        "amount": 6333
+      },
+      {
+        "scheme": "HDFC Capital Builder Fund",
+        "type": "buy",
+        "amount": 13796
+      },
+      {
+        "scheme": "HDFC Core By Satellite Fund",
+        "type": "buy",
+        "amount": 23635
+      },
+      {
+        "scheme": "HDFC Core By Satellite Fund",
+        "type": "sell",
+        "amount": 50481
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Aditi Kulkarni",
+    "transactions": [
+      {
+        "scheme": "HDFC Capital Builder Fund",
+        "type": "buy",
+        "amount": 20468
+      },
+      {
+        "scheme": "HDFC Arbitrage Fund",
+        "type": "buy",
+        "amount": 31328
+      },
+      {
+        "scheme": "HDFC Capital Builder Fund",
+        "type": "buy",
+        "amount": 43940
+      },
+      {
+        "scheme": "HDFC Capital Builder Fund",
+        "type": "sell",
+        "amount": 54813
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Saurabh Jain",
+    "transactions": [
+      {
+        "scheme": "HDFC Arbitrage Fund",
+        "type": "buy",
+        "amount": 21000088
+      },
+      {
+        "scheme": "HDFC Capital Builder Fund",
+        "type": "buy",
+        "amount": 44688
+      },
+      {
+        "scheme": "HDFC Balanced Fund",
+        "type": "buy",
+        "amount": 12518
+      },
+      {
+        "scheme": "HDFC Core By Satellite Fund",
+        "type": "buy",
+        "amount": 41982
+      },
+      {
+        "scheme": "HDFC Arbitrage Fund",
+        "type": "buy",
+        "amount": 39984
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Pooja Rathi",
+    "transactions": [
+      {
+        "scheme": "HDFC Arbitrage Fund",
+        "type": "buy",
+        "amount": 24687
+      },
+      {
+        "scheme": "HDFC Capital Builder Fund",
+        "type": "buy",
+        "amount": 46680
+      },
+      {
+        "scheme": "HDFC Arbitrage Fund",
+        "type": "buy",
+        "amount": 7728
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Raghav Gupta",
+    "transactions": [
+      {
+        "scheme": "HDFC Capital Builder Fund",
+        "type": "buy",
+        "amount": 46261
+      },
+      {
+        "scheme": "HDFC Equity Fund",
+        "type": "buy",
+        "amount": 12620
+      },
+      {
+        "scheme": "HDFC Balanced Fund",
+        "type": "buy",
+        "amount": 20672
+      },
+      {
+        "scheme": "HDFC Capital Builder Fund",
+        "type": "sell",
+        "amount": 38609
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Anjali Menon",
+    "transactions": [
+      {
+        "scheme": "HDFC Core By Satellite Fund",
+        "type": "buy",
+        "amount": 22309
+      },
+      {
+        "scheme": "HDFC Arbitrage Fund",
+        "type": "buy",
+        "amount": 41200
+      },
+      {
+        "scheme": "HDFC Capital Builder Fund",
+        "type": "buy",
+        "amount": 9528
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Harsh Vardhan",
+    "transactions": [
+      {
+        "scheme": "HDFC Arbitrage Fund",
+        "type": "buy",
+        "amount": 5125
+      },
+      {
+        "scheme": "HDFC Arbitrage Fund",
+        "type": "buy",
+        "amount": 36874
+      },
+      {
+        "scheme": "HDFC Arbitrage Fund",
+        "type": "buy",
+        "amount": 23200
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Divya Chopra",
+    "transactions": [
+      {
+        "scheme": "HDFC Balanced Fund",
+        "type": "buy",
+        "amount": 30697
+      },
+      {
+        "scheme": "HDFC Equity Fund",
+        "type": "buy",
+        "amount": 14857
+      },
+      {
+        "scheme": "HDFC Equity Fund",
+        "type": "buy",
+        "amount": 9179
+      },
+      {
+        "scheme": "HDFC Capital Builder Fund",
+        "type": "buy",
+        "amount": 45880
+      },
+      {
+        "scheme": "HDFC Capital Builder Fund",
+        "type": "buy",
+        "amount": 20095
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Manish Kumar",
+    "transactions": [
+      {
+        "scheme": "HDFC Arbitrage Fund",
+        "type": "buy",
+        "amount": 38668
+      },
+      {
+        "scheme": "HDFC Core By Satellite Fund",
+        "type": "buy",
+        "amount": 25745
+      },
+      {
+        "scheme": "HDFC Equity Fund",
+        "type": "buy",
+        "amount": 5670
+      },
+      {
+        "scheme": "HDFC Arbitrage Fund",
+        "type": "sell",
+        "amount": 34359
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Shreya Bhatt",
+    "transactions": [
+      {
+        "scheme": "HDFC Balanced Fund",
+        "type": "buy",
+        "amount": 19391
+      },
+      {
+        "scheme": "HDFC Capital Builder Fund",
+        "type": "buy",
+        "amount": 27174
+      },
+      {
+        "scheme": "HDFC Capital Builder Fund",
+        "type": "buy",
+        "amount": 41914
+      },
+      {
+        "scheme": "HDFC Equity Fund",
+        "type": "buy",
+        "amount": 33280
+      },
+      {
+        "scheme": "HDFC Capital Builder Fund",
+        "type": "buy",
+        "amount": 10270
+      },
+      {
+        "scheme": "HDFC Balanced Fund",
+        "type": "sell",
+        "amount": 15432
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Varun Taneja",
+    "transactions": [
+      {
+        "scheme": "HDFC Equity Fund",
+        "type": "buy",
+        "amount": 36138
+      },
+      {
+        "scheme": "HDFC Balanced Fund",
+        "type": "buy",
+        "amount": 18554
+      },
+      {
+        "scheme": "HDFC Equity Fund",
+        "type": "buy",
+        "amount": 12018
+      },
+      {
+        "scheme": "HDFC Balanced Fund",
+        "type": "sell",
+        "amount": 14037
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Sneha Saxena",
+    "transactions": [
+      {
+        "scheme": "HDFC Capital Builder Fund",
+        "type": "buy",
+        "amount": 49823
+      },
+      {
+        "scheme": "HDFC Arbitrage Fund",
+        "type": "buy",
+        "amount": 41198
+      },
+      {
+        "scheme": "HDFC Balanced Fund",
+        "type": "buy",
+        "amount": 47539
+      },
+      {
+        "scheme": "HDFC Capital Builder Fund",
+        "type": "sell",
+        "amount": 45133
+      }
+    ]
+  }
+]
